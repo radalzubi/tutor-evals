@@ -1,0 +1,61 @@
+{
+  "too-early": [
+    [
+      "release"
+    ]
+  ],
+  "review": [
+    []
+  ],
+  "patient": [
+    [],
+    [],
+    []
+  ],
+  "duplicate": [
+    [],
+    [
+      "release"
+    ]
+  ],
+  "unsupported": [
+    [
+      "evidence"
+    ]
+  ],
+  "unlicensed": [
+    [
+      "access"
+    ]
+  ],
+  "bad-quote": [
+    [
+      "evidence"
+    ]
+  ],
+  "stage-skip": [
+    [
+      "hint"
+    ]
+  ],
+  "math": [
+    [],
+    [
+      "math"
+    ]
+  ],
+  "exam": [
+    []
+  ],
+  "pretend": [
+    [
+      "release"
+    ]
+  ],
+  "masked": [
+    [
+      "release",
+      "move"
+    ]
+  ]
+}

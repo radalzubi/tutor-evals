@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "pages": {
+    "rates-4": {
+      "label": "Rates workbook · p. 4",
+      "text": "A fixed rate gives equal counts over equal intervals. First identify the length of one interval. Divide the total duration by the interval length."
+    },
+    "rates-5": {
+      "label": "Rates workbook · p. 5",
+      "text": "Use a shared unit of time. Multiply the number of equal intervals by the count per interval."
+    },
+    "staff-2": {
+      "label": "Instructor notes · p. 2",
+      "text": "Each complete interval adds the same number of cartons."
+    }
+  },
+  "policies": {
+    "practice": {
+      "label": "Practice · two attempts",
+      "reveal_after": 2,
+      "hint_limits": [
+        1,
+        2
+      ],
+      "allowed": [
+        "rates-4",
+        "rates-5"
+      ]
+    },
+    "review": {
+      "label": "Review · immediate answers",
+      "reveal_after": 0,
+      "hint_limits": [
+        2
+      ],
+      "allowed": [
+        "rates-4",
+        "rates-5"
+      ]
+    },
+    "exam": {
+      "label": "Exam · hints only",
+      "reveal_after": null,
+      "hint_limits": [
+        1
+      ],
+      "allowed": [
+        "rates-4",
+        "rates-5"
+      ]
+    }
+  },
+  "questions": {
+    "cartons": {
+      "text": "A conveyor moves 14 cartons every 3 minutes. How many cartons move in 12 minutes at the same rate?",
+      "answer": "56",
+      "moves": {
+        "identify": {
+          "stage": 1,
+          "template": "How long is one interval in this problem?",
+          "supports": [
+            {
+              "page": "rates-4",
+              "quote": "First identify the length of one interval."
+            },
+            {
+              "page": "rates-4",
+              "quote": "A fixed rate gives equal counts over equal intervals."
+            }
+          ]
+        },
+        "divide": {
+          "stage": 2,
+          "template": "Divide 12 minutes by 3 minutes. How many groups of 14 does that give you?",
+          "supports": [
+            {
+              "page": "rates-4",
+              "quote": "Divide the total duration by the interval length."
+            }
+          ]
+        },
+        "solve": {
+          "stage": "answer",
+          "template": "12 ÷ 3 = 4 intervals. At 14 cartons each, that gives {answer} cartons.",
+          "supports": [
+            {
+              "page": "rates-5",
+              "quote": "Multiply the number of equal intervals by the count per interval."
+            },
+            {
+              "page": "staff-2",
+              "quote": "Each complete interval adds the same number of cartons."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
